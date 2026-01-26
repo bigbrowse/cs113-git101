@@ -1,6 +1,6 @@
 #include  
 
 int main() {
-    std::cout << "Hello Git in C++"; 
+    std::cout << "Love C++"; 
     return 0; 
 }
